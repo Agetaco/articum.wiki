@@ -24,6 +24,6 @@ Venha Fazer Parte!
 O Pontão Articum é um espaço aberto e colaborativo. Convidamos todos os gestores culturais, membros de Pontos de Cultura, artistas, produtores culturais, entidades culturais e comunidade local a se juntarem a nós nessa jornada de valorização da cultura e da arte em [Inserir a localização]. Juntos, podemos criar um futuro cultural brilhante e impactante!
 
 Contato:
-Para mais informações, entre em contato conosco através de informações de contato, e-mail articum@pcgoias.com ou telefone 62985246286.
+Para mais informações, entre em contato conosco através de informações de contato, e-mail articum@pccocalzinho.com ou telefone 62985246286.
 
 Junte-se ao movimento cultural do Pontão Articum e vamos construir um cenário cultural vibrante e enriquecedor para todos!
