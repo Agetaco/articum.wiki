@@ -6,11 +6,11 @@ Quem Somos:
 O Pontão Articum é uma iniciativa cultural dedicada a promover a diversidade, a criatividade e a riqueza cultural da nossa região. Acreditamos que a cultura é uma força transformadora e uma ferramenta poderosa para construir uma comunidade mais inclusiva e vibrante.
 
 Nossa Missão:
-Nossa missão é fortalecer os Pontos de Cultura e as iniciativas culturais existentes em [Inserir a localização], além de incentivar o surgimento de novos espaços de produção e difusão cultural. Queremos ser um ponto central de articulação, formação e colaboração entre os agentes culturais, fomentando o diálogo, a troca de experiências e o desenvolvimento conjunto de projetos culturais.
+Nossa missão é fortalecer os Pontos de Cultura e as iniciativas culturais existentes em Cocalzinho de goiás, além de incentivar o surgimento de novos espaços de produção e difusão cultural. Queremos ser um ponto central de articulação, formação e colaboração entre os agentes culturais, fomentando o diálogo, a troca de experiências e o desenvolvimento conjunto de projetos culturais.
 
 O Que Fazemos:
 
-Mobilização Cultural: Identificamos, apoiamos e fortalecemos os Pontos de Cultura já presentes em nossa região, reconhecendo seu papel vital na promoção da cultura local.
+Mobilização Cultural: Identificamos, apoiamos e fortalecemos os Pontos de Cultura já presentes em nossa comunidade e região, reconhecendo seu papel vital na promoção da cultura local.
 
 Articulação em Rede: Criamos uma rede de colaboração entre os Pontos de Cultura, promovendo ações conjuntas, trocas culturais e parcerias enriquecedoras.
 
@@ -24,6 +24,6 @@ Venha Fazer Parte!
 O Pontão Articum é um espaço aberto e colaborativo. Convidamos todos os gestores culturais, membros de Pontos de Cultura, artistas, produtores culturais, entidades culturais e comunidade local a se juntarem a nós nessa jornada de valorização da cultura e da arte em [Inserir a localização]. Juntos, podemos criar um futuro cultural brilhante e impactante!
 
 Contato:
-Para mais informações, entre em contato conosco através de [Inserir informações de contato, como e-mail ou telefone].
+Para mais informações, entre em contato conosco através de informações de contato, e-mail articum@pcgoias.com ou telefone 62985246286.
 
 Junte-se ao movimento cultural do Pontão Articum e vamos construir um cenário cultural vibrante e enriquecedor para todos!
